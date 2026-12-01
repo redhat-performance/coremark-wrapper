@@ -25,6 +25,7 @@ CoreMark Options:
   --powers_2: Starting at 1, run the number of CPUs by powers of 2.
       Runs at 1, 2, 4, 8, 16, ... up to max CPUs.
       Cannot be used together with --cpu_add.
+  --tools_version <vers>:  Git release of test tools to use.  Default is main.
 
 General test_tools options:
   --home_parent <value>: Parent home directory. If not set, defaults to current working directory.
